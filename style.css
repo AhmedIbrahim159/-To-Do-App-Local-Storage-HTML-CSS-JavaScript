@@ -1,0 +1,249 @@
+
+           body {
+               font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+               background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+               min-height: 100vh;
+               margin: 0;
+               padding: 20px;
+           }
+    
+           .container {
+               width: 500px;
+               margin: 30px auto;
+               box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+               border-radius: 15px;
+               overflow: hidden;
+           }
+    
+           .form {
+               background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+               padding: 25px;
+               display: flex;
+               align-items: center;
+               gap: 10px;
+               flex-wrap: wrap;
+           }
+    
+           .input {
+               padding: 12px 16px;
+               border: none;
+               border-radius: 8px;
+               flex: 1;
+               min-width: 200px;
+               font-size: 16px;
+               box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+               transition: box-shadow 0.3s;
+           }
+    
+           .input:focus {
+               outline: none;
+               box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+           }
+    
+           .add {
+               border: none;
+               background-color: #ff6b6b;
+               color: white;
+               padding: 12px 20px;
+               border-radius: 8px;
+               cursor: pointer;
+               font-weight: bold;
+               transition: 0.3s ease;
+               box-shadow: 0 4px 15px rgba(255, 107, 107, 0.3);
+               white-space: nowrap;
+           }
+    
+           .add:hover {
+               background-color: #ff5252;
+               transform: translateY(-2px);
+               box-shadow: 0 6px 20px rgba(255, 107, 107, 0.4);
+           }
+    
+           .tasks {
+               background-color: #f8f9fa;
+               padding: 20px;
+               max-height: 500px;
+               overflow-y: auto;
+           }
+    
+           .tasks .task {
+               background-color: white;
+               padding: 15px;
+               border-radius: 10px;
+               display: flex;
+               justify-content: space-between;
+               align-items: center;
+               transition: 0.3s;
+               cursor: pointer;
+               border-left: 4px solid #667eea;
+               box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+               word-break: break-word;
+           }
+    
+           .tasks .task:not(:last-child) {
+               margin-bottom: 12px;
+           }
+    
+           .tasks .task:hover {
+               box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+               transform: translateX(5px);
+           }
+    
+           .tasks .task.done {
+               opacity: 0.6;
+               text-decoration: line-through;
+           }
+    
+           .tasks .task span {
+               font-weight: bold;
+               font-size: 12px;
+               background-color: #ff6b6b;
+               color: white;
+               padding: 4px 8px;
+               border-radius: 6px;
+               cursor: pointer;
+               transition: 0.2s;
+               flex-shrink: 0;
+               margin-left: 10px;
+           }
+    
+           .tasks .task span:hover {
+               background-color: #ff5252;
+               transform: scale(1.1);
+           }
+    
+           /* Tablet Devices */
+           @media (max-width: 768px) {
+               .container {
+                   width: 90%;
+                   margin: 30px auto;
+               }
+    
+               .form {
+                   padding: 18px;
+                   gap: 8px;
+               }
+    
+               .input {
+                   min-width: 150px;
+                   font-size: 14px;
+                   padding: 10px 12px;
+               }
+    
+               .add {
+                   padding: 10px 16px;
+                   font-size: 14px;
+               }
+    
+               .tasks {
+                   padding: 15px;
+               }
+    
+               .tasks .task {
+                   padding: 12px;
+                   flex-wrap: wrap;
+               }
+    
+               .tasks .task span {
+                   font-size: 11px;
+                   padding: 3px 6px;
+               }
+           }
+    
+           /* Mobile Devices */
+           @media (max-width: 480px) {
+               body {
+                   padding: 10px;
+               }
+    
+               .container {
+                   width: 100%;
+                   margin: 20px auto;
+                   border-radius: 12px;
+               }
+    
+               .form {
+                   padding: 15px;
+                   gap: 8px;
+                   flex-direction: column;
+               }
+    
+               .input {
+                   width: 100%;
+                   min-width: unset;
+                   font-size: 14px;
+                   padding: 10px 12px;
+               }
+    
+               .add {
+                   width: 100%;
+                   padding: 12px;
+                   font-size: 14px;
+               }
+    
+               .tasks {
+                   padding: 12px;
+                   max-height: 400px;
+               }
+    
+               .tasks .task {
+                   padding: 10px;
+                   font-size: 14px;
+               }
+    
+               .tasks .task span {
+                   font-size: 10px;
+                   padding: 3px 6px;
+                   margin-left: 5px;
+               }
+    
+               .tasks .task:hover {
+                   transform: translateX(3px);
+               }
+           }
+                   .header {
+                       background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                       padding: 20px 25px;
+                       color: white;
+                       text-align: center;
+                       border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+                   }
+        
+                   .header h1 {
+                       margin: 0 0 10px 0;
+                       font-size: 28px;
+                   }
+        
+                   .datetime {
+                       display: flex;
+                       flex-direction: column;
+                       gap: 5px;
+                       font-size: 14px;
+                       opacity: 0.9;
+                   }
+        
+                   .datetime span {
+                       font-weight: 500;
+                   }
+        
+                   @media (max-width: 768px) {
+                       .header h1 {
+                           font-size: 24px;
+                       }
+        
+                       .datetime {
+                           font-size: 12px;
+                       }
+                   }
+        
+                   @media (max-width: 480px) {
+                       .header h1 {
+                           font-size: 20px;
+                           margin: 0 0 8px 0;
+                       }
+        
+                       .datetime {
+                           font-size: 11px;
+                           gap: 3px;
+                       }
+                   }
